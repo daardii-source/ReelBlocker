@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Reel Blocker</string>
+    <string name="service_description">Closes Facebook Reels, YouTube Shorts and Instagram Reels by pressing Back when they open. Only watches those three apps. Has no internet access.</string>
+</resources>
